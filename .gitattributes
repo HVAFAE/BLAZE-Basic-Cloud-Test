@@ -1,0 +1,5 @@
+# Keep line endings correct for each platform, whatever the uploader's settings.
+*.sh   text eol=lf
+*.bat  text eol=crlf
+*.ps1  text eol=crlf
+*.txt  text eol=crlf
