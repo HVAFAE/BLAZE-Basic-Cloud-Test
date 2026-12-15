@@ -1,5 +1,7 @@
 # Keep line endings correct for each platform, whatever the uploader's settings.
+# .bat and .ps1 are stored byte-for-byte (CRLF) so raw GitHub downloads stay
+# Windows-style; Git's eol=crlf would only fix them on clone, not on download.
 *.sh   text eol=lf
-*.bat  text eol=crlf
-*.ps1  text eol=crlf
+*.bat  -text
+*.ps1  -text
 *.txt  text eol=crlf
