@@ -12,7 +12,7 @@ WINDOWS
      saved .txt file from the same folder as the .bat.
 
   Or download and run in one step from Command Prompt:
-  curl -fsSLo run-diagnostics.bat https://raw.githubusercontent.com/JCEternal/BLAZE-Basic-Cloud-Test/main/run-diagnostics.bat && .\run-diagnostics.bat
+  curl -fsSLo run-diagnostics.bat https://raw.githubusercontent.com/HVAFAE/BLAZE-Basic-Cloud-Test/main/run-diagnostics.bat && .\run-diagnostics.bat
 
 LINUX
   1. Copy run-diagnostics.sh to the machine.
@@ -21,7 +21,7 @@ LINUX
   3. Photograph the screen, or send the saved .txt file from the current folder.
 
   Or download and run in one step:
-  curl -fsSL -o run-diagnostics.sh https://raw.githubusercontent.com/JCEternal/BLAZE-Basic-Cloud-Test/main/run-diagnostics.sh && sudo bash run-diagnostics.sh
+  curl -fsSL -o run-diagnostics.sh https://raw.githubusercontent.com/HVAFAE/BLAZE-Basic-Cloud-Test/main/run-diagnostics.sh && sudo bash run-diagnostics.sh
 
 The source/ folder is for maintainers only (editable PowerShell source and the
 script that builds run-diagnostics.bat from it).
