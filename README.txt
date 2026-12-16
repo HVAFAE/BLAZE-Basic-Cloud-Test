@@ -17,7 +17,12 @@ WHAT IT CHECKS
     DNS, connection, and whether the certificate is trusted (catches SSL
     inspection by firewalls or antivirus)
   - STUN on UDP 33000 (live video), which also shows the site's public IP
-  The SUMMARY at the end lists every result as OK, WARN or FAIL.
+  The SUMMARY near the end lists every result as OK, WARN or FAIL.
+  The ANALYSIS at the very end explains each problem in plain English:
+  "What it means" (the most likely cause, e.g. a firewall blocking a port,
+  SSL inspection, DNS filtering, a wrong clock or an out-of-date certificate
+  list) and "What to do". It compares with fonts.gstatic.com (a Google
+  server) to tell a general internet problem from one specific to Hanwha.
   Source of the endpoint list:
   https://support.hanwhavision.com/hc/en-001/articles/53117010617235
 
@@ -26,7 +31,8 @@ WINDOWS
   2. Right-click run-diagnostics.bat > "Run as administrator"
      (administrator rights are only needed if OpenSSL must be installed).
   3. When it finishes (about 30 seconds), the window stays open. Photograph
-     the SUMMARY, or send the saved .txt file from the same folder as the .bat.
+     the ANALYSIS at the end (and the SUMMARY above it), or better, send the
+     saved .txt file from the same folder as the .bat.
 
   Or download and run in one step from Command Prompt:
   curl -fsSLo run-diagnostics.bat https://raw.githubusercontent.com/HVAFAE/BLAZE-Basic-Cloud-Test/main/run-diagnostics.bat && .\run-diagnostics.bat
@@ -35,7 +41,8 @@ LINUX
   1. Copy run-diagnostics.sh to the machine.
   2. Run:   sudo bash run-diagnostics.sh
      (sudo is only needed if openssl / nslookup / nc must be installed).
-  3. Photograph the SUMMARY, or send the saved .txt file from the current folder.
+  3. Photograph the ANALYSIS at the end (and the SUMMARY above it), or better,
+     send the saved .txt file from the current folder.
 
   Or download and run in one step:
   curl -fsSL -o run-diagnostics.sh https://raw.githubusercontent.com/HVAFAE/BLAZE-Basic-Cloud-Test/main/run-diagnostics.sh && sudo bash run-diagnostics.sh
